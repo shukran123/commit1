@@ -1,2 +1,1 @@
-# commit1
-commit file
+feat: initialize project with base configuration
